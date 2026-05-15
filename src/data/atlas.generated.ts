@@ -27,7 +27,7 @@ export interface AtlasMap {
   lanesNote: string;
 }
 
-export const generatedAt = "2026-05-15T19:36:57.671Z";
+export const generatedAt = "2026-05-15T19:41:13.113Z";
 export const totalConcepts = 193;
 
 export const maps: AtlasMap[] = [
